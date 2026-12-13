@@ -16,7 +16,7 @@ Repo Scout is designed for the common agent workflow of orienting in an unfamili
 Requirements: Node.js 20 or newer. There are no runtime dependencies.
 
 ```bash
-git clone <repository-url>
+git clone https://github.com/sivien10969/mcp-repo-scout.git
 cd mcp-repo-scout
 npm test
 npm run smoke
@@ -44,6 +44,31 @@ Adapt [`examples/mcp-config.json`](examples/mcp-config.json):
 ```
 
 If `--root` is omitted, the server uses its current working directory.
+
+> Note: the npm package is not published yet, so install from a git clone as
+> above and point your MCP client at `src/cli.js` with `node`. There is no
+> working `npx mcp-repo-scout` command until the package is published.
+
+## Docker
+
+```bash
+git clone https://github.com/sivien10969/mcp-repo-scout.git
+cd mcp-repo-scout
+docker build -t mcp-repo-scout .
+docker run --rm -i -v "$PWD:/workspace:ro" mcp-repo-scout
+```
+
+Mount the repository you want to expose at `/workspace` (read-only
+recommended); the container entrypoint serves it over stdio.
+
+## Registry metadata
+
+- `server.json` — official MCP Registry server metadata
+  (`io.github.sivien10969/mcp-repo-scout`); submission follows the npm
+  package publication, since the registry entry references that package.
+- `glama.json` — Glama maintainer metadata.
+- `package.json` carries the matching `mcpName` field required for
+  registry ownership verification.
 
 ## Security model
 

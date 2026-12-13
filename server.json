@@ -1,0 +1,31 @@
+{
+  "$schema": "https://static.modelcontextprotocol.io/schemas/2025-12-11/server.schema.json",
+  "name": "io.github.sivien10969/mcp-repo-scout",
+  "title": "MCP Repo Scout",
+  "description": "Safe read-only MCP server for AI coding agents to explore repositories.",
+  "version": "0.1.0",
+  "repository": {
+    "url": "https://github.com/sivien10969/mcp-repo-scout",
+    "source": "github"
+  },
+  "websiteUrl": "https://umisiven.com",
+  "packages": [
+    {
+      "registryType": "npm",
+      "identifier": "mcp-repo-scout",
+      "version": "0.1.0",
+      "transport": {
+        "type": "stdio"
+      },
+      "packageArguments": [
+        {
+          "type": "named",
+          "name": "--root",
+          "description": "Absolute path to the repository to expose read-only. Defaults to the current working directory.",
+          "isRequired": false,
+          "format": "filepath"
+        }
+      ]
+    }
+  ]
+}

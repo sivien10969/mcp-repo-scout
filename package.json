@@ -1,1 +1,28 @@
-{"bin":{"mcp-repo-scout":"./src/cli.js"},"description":"Zero-dependency MCP stdio server for safe, read-only repository context.","engines":{"node":">=20"},"exports":"./src/index.js","keywords":["mcp","model-context-protocol","ai-agents","developer-tools","code-search","repository-context"],"license":"Apache-2.0","name":"mcp-repo-scout","scripts":{"smoke":"node ./examples/smoke.js","start":"node ./src/cli.js","test":"node --test"},"type":"module","version":"0.1.0"}
+{
+  "bin": {
+    "mcp-repo-scout": "./src/cli.js"
+  },
+  "description": "Zero-dependency MCP stdio server for safe, read-only repository context.",
+  "engines": {
+    "node": ">=20"
+  },
+  "exports": "./src/index.js",
+  "keywords": [
+    "mcp",
+    "model-context-protocol",
+    "ai-agents",
+    "developer-tools",
+    "code-search",
+    "repository-context"
+  ],
+  "license": "Apache-2.0",
+  "name": "mcp-repo-scout",
+  "scripts": {
+    "smoke": "node ./examples/smoke.js",
+    "start": "node ./src/cli.js",
+    "test": "node --test"
+  },
+  "type": "module",
+  "version": "0.1.0",
+  "mcpName": "io.github.sivien10969/mcp-repo-scout"
+}
