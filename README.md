@@ -1,5 +1,7 @@
 # MCP Repo Scout
 
+[![MCP Repo Scout MCP server](https://glama.ai/mcp/servers/sivien10969/mcp-repo-scout/badges/score.svg)](https://glama.ai/mcp/servers/sivien10969/mcp-repo-scout)
+
 Zero-dependency [Model Context Protocol](https://modelcontextprotocol.io/) stdio server that gives AI coding agents safe, read-only repository context.
 
 Repo Scout is designed for the common agent workflow of orienting in an unfamiliar codebase without granting shell, write, or unrestricted filesystem access. It exposes four bounded tools over JSON-RPC:
