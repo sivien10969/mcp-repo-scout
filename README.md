@@ -45,9 +45,8 @@ Adapt [`examples/mcp-config.json`](examples/mcp-config.json):
 
 If `--root` is omitted, the server uses its current working directory.
 
-> Note: the npm package is not published yet, so install from a git clone as
-> above and point your MCP client at `src/cli.js` with `node`. There is no
-> working `npx mcp-repo-scout` command until the package is published.
+> The npm package is published: `npx mcp-repo-scout --root=/path/to/repo` works,
+> or use the git clone above and point your MCP client at `src/cli.js` with `node`.
 
 ## Docker
 

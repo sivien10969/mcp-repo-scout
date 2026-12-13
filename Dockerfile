@@ -5,6 +5,8 @@ WORKDIR /app
 COPY package.json ./
 COPY src ./src
 
+RUN mkdir -p /workspace && chown node:node /workspace
+
 USER node
 
 # The repository to expose read-only is expected to be mounted at /workspace:
