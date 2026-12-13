@@ -63,8 +63,8 @@ recommended); the container entrypoint serves it over stdio.
 ## Registry metadata
 
 - `server.json` — official MCP Registry server metadata
-  (`io.github.sivien10969/mcp-repo-scout`); submission follows the npm
-  package publication, since the registry entry references that package.
+  (`io.github.sivien10969/mcp-repo-scout`) referencing the published npm
+  package; registry submission is pending.
 - `glama.json` — Glama maintainer metadata.
 - `package.json` carries the matching `mcpName` field required for
   registry ownership verification.
