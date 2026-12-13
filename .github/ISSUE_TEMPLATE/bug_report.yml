@@ -1,0 +1,20 @@
+name: Bug report
+description: Report incorrect or unsafe repository-context behavior
+labels: [bug]
+body:
+  - type: input
+    id: version
+    attributes: {label: Version, placeholder: 0.1.0}
+    validations: {required: true}
+  - type: textarea
+    id: reproduction
+    attributes: {label: Minimal reproduction, description: Include MCP request and repository layout with secrets removed.}
+    validations: {required: true}
+  - type: textarea
+    id: expected
+    attributes: {label: Expected result}
+    validations: {required: true}
+  - type: textarea
+    id: actual
+    attributes: {label: Actual result}
+    validations: {required: true}

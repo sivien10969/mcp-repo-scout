@@ -1,0 +1,15 @@
+name: Feature request
+description: Propose a read-only repository-context capability
+labels: [enhancement]
+body:
+  - type: textarea
+    id: problem
+    attributes: {label: Problem}
+    validations: {required: true}
+  - type: textarea
+    id: proposal
+    attributes: {label: Proposed tool behavior}
+    validations: {required: true}
+  - type: textarea
+    id: security
+    attributes: {label: Security considerations}
