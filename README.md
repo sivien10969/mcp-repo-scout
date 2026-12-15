@@ -1,6 +1,6 @@
 # MCP Repo Scout
 
-[![MCP Repo Scout MCP server](https://glama.ai/mcp/servers/sivien10969/mcp-repo-scout/badges/score.svg)](https://glama.ai/mcp/servers/sivien10969/mcp-repo-scout)
+[![MCP Repo Scout MCP server](https://glama.ai/mcp/servers/sivien10969/mcp-repo-scout/badges/score.svg)](https://glama.ai/mcp/servers/sivien10969/mcp-repo-scout) [![Listed on mcpservers.org](https://mcpservers.org/badge.svg)](https://mcpservers.org/servers/sivien10969/mcp-repo-scout)
 
 Zero-dependency [Model Context Protocol](https://modelcontextprotocol.io/) stdio server that gives AI coding agents safe, read-only repository context.
 
@@ -66,7 +66,7 @@ recommended); the container entrypoint serves it over stdio.
 
 - `server.json` — official MCP Registry server metadata
   (`io.github.sivien10969/mcp-repo-scout`) referencing the published npm
-  package; registry submission is pending.
+  package; listed in the official MCP Registry as active.
 - `glama.json` — Glama maintainer metadata.
 - `package.json` carries the matching `mcpName` field required for
   registry ownership verification.
