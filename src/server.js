@@ -1,9 +1,17 @@
 import { createRepository } from "./repo.js";
 
+const READ_ONLY = {
+  readOnlyHint: true,
+  destructiveHint: false,
+  idempotentHint: true,
+  openWorldHint: false,
+};
+
 export const TOOLS = [
   {
     name: "list_files",
     description: "List repository files under a relative path. Ignores .git, node_modules, build output, symlinks, and other generated directories.",
+    annotations: READ_ONLY,
     inputSchema: {
       type: "object",
       properties: {
@@ -16,6 +24,7 @@ export const TOOLS = [
   {
     name: "search_text",
     description: "Search UTF-8 text files for a literal string and return bounded line-level matches.",
+    annotations: READ_ONLY,
     inputSchema: {
       type: "object",
       properties: {
@@ -31,6 +40,7 @@ export const TOOLS = [
   {
     name: "read_file",
     description: "Read a bounded line range from a UTF-8 text file inside the repository.",
+    annotations: READ_ONLY,
     inputSchema: {
       type: "object",
       properties: {
@@ -45,6 +55,7 @@ export const TOOLS = [
   {
     name: "repo_summary",
     description: "Summarize repository size, top-level entries, file extensions, manifests, and ignored directories.",
+    annotations: READ_ONLY,
     inputSchema: { type: "object", properties: {}, additionalProperties: false },
   },
 ];
