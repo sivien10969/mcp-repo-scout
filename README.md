@@ -1,6 +1,6 @@
 # MCP Repo Scout
 
-[![MCP Repo Scout MCP server](https://glama.ai/mcp/servers/sivien10969/mcp-repo-scout/badges/score.svg)](https://glama.ai/mcp/servers/sivien10969/mcp-repo-scout) [![Listed on mcpservers.org](https://mcpservers.org/badge.svg)](https://mcpservers.org/servers/sivien10969/mcp-repo-scout) [![M8ven Score](https://m8ven.ai/badge/mcp/sivien10969/mcp-repo-scout)](https://m8ven.ai/mcp/sivien10969/mcp-repo-scout?s=readme)
+[![MCP Repo Scout MCP server](https://glama.ai/mcp/servers/sivien10969/mcp-repo-scout/badges/score.svg)](https://glama.ai/mcp/servers/sivien10969/mcp-repo-scout) [![Listed on mcpservers.org](https://mcpservers.org/badge.svg)](https://mcpservers.org/servers/sivien10969/mcp-repo-scout) [![M8ven Score](https://m8ven.ai/badge/mcp/sivien10969-mcp-repo-scout-qtn3ea?v=48b7bfb95043086f535224ba477b101b)](https://m8ven.ai/mcp/sivien10969-mcp-repo-scout-qtn3ea?s=readme)
 
 Zero-dependency [Model Context Protocol](https://modelcontextprotocol.io/) stdio server that gives AI coding agents safe, read-only repository context.
 
